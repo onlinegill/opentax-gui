@@ -1,0 +1,13 @@
+# OpenTax CLI binary & installer
+bin/
+install.sh
+
+# Local return state, PDF cache, uploads, exports, and attachments
+.state/
+.pdf-cache/
+
+# OS / Editor / Node artifacts
+node_modules/
+.DS_Store
+*.log
+opentax-fork/

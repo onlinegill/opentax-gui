@@ -1,0 +1,10 @@
+{
+  "name": "opentax-gui",
+  "version": "1.0.0",
+  "description": "Local web application GUI wrapping the OpenTax CLI for full Form 1040 tax preparation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true
+}
